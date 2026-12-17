@@ -1,0 +1,5 @@
+1.As a developer, I want to assemble the physical micro:bit robot hardware, so that I have a working hardware platform for subsequent feature development.
+2.As a developer, I want the micro:bit LED matrix to show user-specified numeric values, so that basic output visualization can be verified.
+3.As a developer, I want the micro:bit robot to recognize different human faces, so that the robot can distinguish between different people.
+4.As a developer, I want each recognized face to be bound to a unique number, so that the matching number will display on the LED matrix when that face is detected.
+5.As a developer, I want stored face image data to be protected via hash transformation, so that raw face biometric information will not be stored in plaintext.
